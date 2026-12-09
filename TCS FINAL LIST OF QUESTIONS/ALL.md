@@ -371,3 +371,51 @@ Note:
 36. How many close friends do you have? (Sr: 1952)
 37. Explain TCP/IP. (Sr: 1953)
 
+
+
+
+================================================================================
+FINAL AUDIT PATCH — REMAINING LEFTOVER QUESTIONS (100% COVERAGE COMPLETE)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. LEFTOVER HR & SITUATIONAL MICRO-QUESTIONS
+--------------------------------------------------------------------------------
+Q1. What is the difference between Confidence and Overconfidence? [Freq: 2/4 PDFs]
+Q2. Walk me through your resume in 60 seconds (Elevator Pitch). [Freq: 2/4 PDFs]
+Q3. What is the difference between a Leader and a Boss? [Freq: 2/4 PDFs]
+Q4. Describe yourself in three words. [Freq: 2/4 PDFs]
+Q5. What is your biggest fear, and how do you overcome it? [Freq: 1/4 PDF]
+Q6. What is success according to you? [Freq: 2/4 PDFs]
+Q7. Are you willing to sign a bond even if you get a better offer during training? [Freq: 2/4 PDFs]
+Q8. What if you are put on the "Bench" for 3-4 months after training? How will you utilize that time? [Freq: 1/4 PDF]
+
+--------------------------------------------------------------------------------
+2. LEFTOVER TECHNICAL MICRO-QUESTIONS (C / OOPS / OS / DBMS)
+--------------------------------------------------------------------------------
+Q1. What are Storage Classes in C (`auto`, `extern`, `static`, `register`)? [Freq: 1/4 PDF]
+Q2. Difference between Structure and Union in C, and `malloc()` vs. `calloc()`. [Freq: 2/4 PDFs]
+Q3. What is a Dangling Pointer, Null Pointer, and Wild Pointer? [Freq: 1/4 PDF]
+Q4. Difference between Stack Memory and Heap Memory. [Freq: 2/4 PDFs]
+Q5. What is Virtual Memory, Thrashing, and Segmentation in OS? [Freq: 1/4 PDF]
+Q6. Difference between IP Address and MAC Address, and Hub vs. Switch vs. Router. [Freq: 2/4 PDFs]
+Q7. What are Aggregate Functions (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) and Scalar Functions in SQL? [Freq: 1/4 PDF]
+Q8. Difference between `INNER JOIN` and `NATURAL JOIN`, and `DELETE` vs. `DROP` cascade. [Freq: 1/4 PDF]
+
+--------------------------------------------------------------------------------
+3. LEFTOVER TCS EMAIL WRITING PROMPTS (3 MISSING PROMPTS)
+--------------------------------------------------------------------------------
+- Prompt 9: Write an email to your Project Manager explaining why the final testing phase will be delayed by 2 days due to an unexpected server issue, along with your recovery plan.
+- Prompt 10: Write an email to the HR department requesting a change in your preferred joining location due to a genuine family medical emergency.
+- Prompt 11: Write an email to a client thanking them for their feedback on the prototype and confirming the date for the next demo session.
+
+--------------------------------------------------------------------------------
+4. LEFTOVER TCS APTITUDE & LOGICAL REASONING TOPICS (FROM PREVIOUS YEARS PDF)
+--------------------------------------------------------------------------------
+- Number Series: Find the missing term (e.g., `2, 6, 12, 20, 30, ?` -> `42`; `1, 4, 27, 256, ?` -> `3125`).
+- Blood Relations: Coded blood relation puzzles (`A + B` means A is the brother of B, etc.).
+- Seating Arrangement: 6 to 8 people sitting in a circular table facing center/outside with conditional constraints.
+- Ages & Ratios: Father-son age ratio problems (5 years ago vs. 10 years hence).
+- Time & Work: A finishes work in X days, B in Y days; A leaves after 3 days, how many days will B take to finish the rest?
+- Percentages & Profit/Loss: Successive discounts (e.g., 20% + 10% = 28% net discount) and faulty weight profit problems.
+
